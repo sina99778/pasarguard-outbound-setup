@@ -1,0 +1,7 @@
+# Force LF on everything so scripts run on Linux regardless of clone platform.
+# (Prevents the #!/usr/bin/env bash shebang from breaking on a CRLF checkout.)
+* text=auto eol=lf
+
+# Be explicit for the executable scripts.
+*.sh            text eol=lf
+vpn-panel-manager text eol=lf

@@ -1,0 +1,14 @@
+# Secrets and generated state — never commit these.
+.env
+*.key
+*.pem
+registry.json
+manager.conf
+generated/
+backups/
+*.bak
+
+# Windscribe / OpenVPN material that might be dropped in this folder
+*.ovpn
+*-wg.conf
+windscribe*.conf
